@@ -1,20 +1,9 @@
-# Apocalipsis MX
+# Apocalipsis MX para Android
 
-Juego de supervivencia de Mario Nuño. Cruza una Guadalajara ficticia desde el Centro Histórico hasta el refugio de Tetlán.
+Juego de supervivencia de Mario Nuño. Abre la [descarga del APK](https://github.com/Asuramaya7/apocalipsis-mx-public/releases/latest/download/Apocalipsis-MX.apk) en tu celular. Si ya tienes el juego, elige actualizar sin desinstalar.
 
-- [Jugar en el navegador](https://asuramaya7.github.io/apocalipsis-mx/). En iPhone abre el enlace en Safari y usa Compartir → Agregar a pantalla de inicio.
-- [Descargar el APK para Android](https://github.com/Asuramaya7/apocalipsis-mx/releases/latest/download/Apocalipsis-MX.apk). Para conservar la partida, instala la actualización sobre la versión anterior.
+En iPhone [abre la versión para Safari](https://asuramaya7.github.io/apocalipsis-mx-safari/) y gira el teléfono. Para crear un acceso directo usa Compartir → Agregar a pantalla de inicio.
 
-El progreso se guarda en cada dispositivo y navegador. Evita borrar los datos del juego. En Android, desde la versión 0.15 puedes buscar actualizaciones en la portada.
+La partida queda guardada en el dispositivo. Si activas las estadísticas, el autor recibe un resumen del progreso, duración, sesiones y rendimiento en Firebase con un ID aleatorio. Puedes desactivar el envío en Estadísticas.
 
-Todos los derechos musicales a Santa Grifa. [Créditos y cartografía](CREDITOS.md). El archivo LICENSE corresponde a Three.js.
-
-## Versión 0.16
-
-La Plaza pide refuerzos en Tetlán. Puedes empezar de nuevo desde el menú con Reiniciar progreso a 0. Se pide confirmación antes de borrar el progreso local.
-
-Las estadísticas son opcionales. Si las activas, el autor recibe en Firebase un resumen asociado con un identificador aleatorio, los horarios de las últimas diez sesiones, el tiempo de juego, bajas, victorias, progreso, equipo, plataforma, modelo si está disponible, versión, carga, FPS y cantidad de errores. Se necesita conexión para sincronizar. Puedes desactivar el envío en Estadísticas. Los registros enviados se conservan. La partida completa se guarda localmente.
-
-## Distribución
-
-Este repositorio contiene la versión jugable. © Mario Nuño. El código original del juego se mantiene en privado. La licencia MIT del archivo LICENSE se aplica a Three.js. Consulta los créditos para conocer las condiciones de los datos de OpenStreetMap y los recursos de terceros.
+Todos los derechos musicales a Santa Grifa. [Créditos y cartografía](CREDITOS.md). LICENSE se aplica a Three.js.
